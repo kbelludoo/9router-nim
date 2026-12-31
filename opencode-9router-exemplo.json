@@ -1,0 +1,1 @@
+{"$schema":"https://opencode.ai/config.json","model":"9router/free","provider":{"9router":{"models":{"free":{"name":"Free (fallback automático)"},"privado":{"name":"Privado (não treina nos dados)"}},"name":"9Router Nim (local)","npm":"@ai-sdk/openai-compatible","options":{"baseURL":"http://127.0.0.1:20128/v1"}}}}
